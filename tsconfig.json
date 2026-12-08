@@ -40,5 +40,15 @@
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true,
-  }
+  },
+  // This is a shared base project; nested packages build with their own tsconfig.
+  // Build lambdas only here; frontend/ and infra/ are separate npm projects.
+  "exclude": [
+    "node_modules",
+    "dist",
+    "frontend",
+    "infra",
+    "statemachine",
+    "cdk.out"
+  ]
 }

@@ -4,8 +4,7 @@
   "description": "Order Workflow with AWS Step Functions + Lambda",
   "main": "index.js",
   "scripts": {
-    "build": "tsc",
-    "test": "jest"
+    "build": "tsc"
   },
   "author": "",
   "license": "MIT",
